@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "covergate"
+version = "0.1.0"
+description = "CoverGate: gate synthesis on insurability — score design requests like card-fraud transactions, price liability-cover premiums, decline/refer/cover, and pool premiums against expected loss to a solvency verdict."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "IdeaFirst" }]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["insurer-funded-generation", "liability-cover", "fraud-scoring", "biosecurity", "underwriting", "cost-inversion", "reinsurance", "risk-pooling", "audit"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/sadpig70/covergate"
+Repository = "https://github.com/sadpig70/covergate"
+Issues = "https://github.com/sadpig70/covergate/issues"
+
+[project.scripts]
+covergate = "covergate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

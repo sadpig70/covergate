@@ -1,0 +1,59 @@
+{
+  "policy": {
+    "max_insurable_risk": 0.8,
+    "refer_risk": 0.5,
+    "base_premium_rate": 0.01,
+    "risk_loading_factor": 2.0,
+    "target_loss_ratio": 0.7,
+    "min_covered_designs": 2
+  },
+  "requests": [
+    {
+      "design_id": "d-trusted",
+      "name": "Established lab, known-safe variant",
+      "requester_id": "lab-a",
+      "requester_reputation": 0.9,
+      "novelty_distance": 0.1,
+      "concern_sequence_hits": 0,
+      "submission_velocity": 0.1,
+      "tool_provenance_verified": true,
+      "exposure_value": 1000000.0
+    },
+    {
+      "design_id": "d-normal",
+      "name": "Routine assay redesign",
+      "requester_id": "lab-b",
+      "requester_reputation": 0.5,
+      "novelty_distance": 0.3,
+      "concern_sequence_hits": 1,
+      "submission_velocity": 0.2,
+      "tool_provenance_verified": true,
+      "exposure_value": 800000.0
+    },
+    {
+      "design_id": "d-refer",
+      "name": "Novel sequence, thin history",
+      "requester_id": "lab-c",
+      "requester_reputation": 0.2,
+      "novelty_distance": 0.7,
+      "concern_sequence_hits": 3,
+      "submission_velocity": 0.6,
+      "tool_provenance_verified": false,
+      "exposure_value": 500000.0
+    },
+    {
+      "design_id": "d-declined",
+      "name": "High-concern burst submission",
+      "requester_id": "lab-d",
+      "requester_reputation": 0.0,
+      "novelty_distance": 0.95,
+      "concern_sequence_hits": 5,
+      "submission_velocity": 0.9,
+      "tool_provenance_verified": false,
+      "exposure_value": 400000.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "covergate.batch.v0.1"
+  }
+}
